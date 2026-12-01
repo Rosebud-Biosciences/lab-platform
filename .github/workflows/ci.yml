@@ -90,7 +90,7 @@ jobs:
       - uses: actions/checkout@v7
       # Repo-wide exceptions live in .checkov.yml with their reasons; per-resource
       # ones are inline next to the resource. The gate stays hard.
-      - uses: bridgecrewio/checkov-action@45edc9d8856b664db2ec251f5f8632361f0a67aa # v12.3139.0
+      - uses: bridgecrewio/checkov-action@d4770c1ac4a966d8c3305b79c348c26232123aa1 # v12.3146.0
         with:
           directory: ${{ matrix.dir }}
           framework: terraform
