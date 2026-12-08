@@ -36,7 +36,7 @@ module "ebs_csi_driver_irsa" {
 # upgrade on the next plan. Bump deliberately.
 module "eks_blueprints_addons_core" {
   source  = "aws-ia/eks-blueprints-addons/aws"
-  version = "~> 1.24.3"
+  version = "~> 1.25.0"
 
   cluster_name      = module.eks.cluster_name
   cluster_endpoint  = module.eks.cluster_endpoint
@@ -112,7 +112,7 @@ module "eks_blueprints_addons_core" {
 # ------------------------------------------------------------------------------
 module "eks_blueprints_addons" {
   source  = "aws-ia/eks-blueprints-addons/aws"
-  version = "~> 1.24.3"
+  version = "~> 1.25.0"
 
   cluster_name              = module.eks.cluster_name
   cluster_endpoint          = module.eks.cluster_endpoint
